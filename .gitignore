@@ -1,0 +1,7 @@
+.env
+workspace/output/*
+!workspace/output/.gitkeep
+workspace/inbox/*
+!workspace/inbox/.gitkeep
+logs/*
+!logs/.gitkeep

@@ -1,0 +1,25 @@
+# Karar Kaydı
+
+## Kapsam ve içerik
+1. Pilot: AI Reels, kod tabanlı çizgi film Short'ları; özgün hikâyeler, her fikre "belgelenmiş / rivayet" etiketi.
+2. Anlatım: dilsiz (ekran yazısı + müzik). Sesli anlatıcı sonra opsiyonel modül.
+3. Platform: önce YouTube Shorts; aynı MP4 sonra Reels'e de gidebilir.
+4. Pilot hedefi: gelir değil; üretim hattı kurmak ve ilk 20-30 videoyla veri toplamak.
+
+## Teknik
+5. Render: WSL'de CPU ile (RTX 3060 gerekmez). Claude yalnızca planlama ve kod için.
+6. Bulut görsel/video üretimi: pilotta yok; ileride bütçe sayacıyla opsiyonel modül.
+7. OpenMontage ve üçüncü taraf skill'ler kurulmaz, yalnızca referans.
+8. Ertelenen: gelir şartları ve toplu içerik politikasının resmî kaynaktan doğrulanması (otomatik yayından önce).
+
+## Altyapı
+9. Ana ajan aracı: Claude Code; Codex ve Ollama sonra eklenebilir.
+10. İzolasyon: ayrı klasör, sınırlı izin; Docker şimdilik yok.
+11. Bütçe koruması: harcamayı kaydeden ve limitte duran basit sayaç.
+
+## Onay modeli
+- Rutin onay: yayın öncesi final video.
+- Her zaman sorulacaklar: harcama, kurulum/silme, hesap/anahtar, yayın.
+
+## Bütçe
+- Toplam tavan 2.000 TL; 1.000 TL Claude'a gidiyor; ek harcama tavanı 1.000 TL.
