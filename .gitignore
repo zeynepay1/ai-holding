@@ -5,3 +5,6 @@ workspace/inbox/*
 !workspace/inbox/.gitkeep
 logs/*
 !logs/.gitkeep
+.venv/
+workspace/reels/*/*.mp4
+workspace/reels/*/*.wav

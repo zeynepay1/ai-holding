@@ -22,3 +22,4 @@ Yayın öncesi final video. Ara aşamalar sormadan ilerler.
 - Skill-first: işi önce skill olarak tanımla. Ayrı ajan yalnızca gerekçeyle önerilir.
 - Gereksiz teknoloji ekleme. Küçük ve minimal ilerle.
 - Kararlar `docs/decisions.md` içinde kayıtlıdır; onaysız değiştirme.
+- skills/short-uret kararlı v1 sürümüdür; onay olmadan değiştirme. Geliştirme skills/short-uret-v2 içinde yapılır.
