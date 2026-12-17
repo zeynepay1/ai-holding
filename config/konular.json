@@ -1,0 +1,13 @@
+{
+  "not": "Günlük hat konu kategorileri. Hat, son 7 videoda kullanılmayan ve performansı en iyi olan kategoriden seçer. Kategori eklemek/çıkarmak için bu listeyi düzenle.",
+  "kategoriler": [
+    {"id": "icat", "ad": "İcatlar ve buluşlar", "ornek": "cırt cırt, ilk sokak lambası, şemsiye"},
+    {"id": "hayvan", "ad": "Tarihte hayvanlar", "ornek": "Emu Savaşı, Onbaşı Ayı, uzaya giden köpek"},
+    {"id": "ilk", "ad": "Dünyada bir ilk", "ornek": "ilk posta pulu, ilk fotoğraf, ilk trafik ışığı"},
+    {"id": "tuhaf", "ad": "Tuhaf ama gerçek", "ornek": "garip yasalar, şaşırtıcı kazalar, ters giden planlar"},
+    {"id": "kesif", "ad": "Keşifler ve kâşifler", "ornek": "kayıp şehirler, kutup yolculukları, batık gemiler"},
+    {"id": "yemek", "ad": "Yiyeceklerin tarihi", "ornek": "dondurmanın, simidin, patates kızartmasının hikâyesi"},
+    {"id": "oyun", "ad": "Oyun ve oyuncaklar", "ornek": "satranç, yo-yo, 2000 yıllık tavla"},
+    {"id": "turk", "ad": "Türk tarihinden ilginç anlar", "ornek": "Hezarfen Ahmed Çelebi, lale devri, ilk Türk matbaası"}
+  ]
+}

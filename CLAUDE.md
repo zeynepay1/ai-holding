@@ -14,6 +14,7 @@ Bu dosya, projede çalışan tüm ajan/araçlar (Claude Code, Codex vb.) için o
 
 ## Rutin onay noktası
 Yayın öncesi final video. Ara aşamalar sormadan ilerler.
+İstisna (2026-12-17, kullanıcı onayıyla): Tiny History Tales günlük hattı (`skills/gunluk-short`) videoyu gizli + zamanlı (17:00) yükler. Kullanıcı o saate kadar Studio'dan durdurabilir; durdurmazsa yayın onaylanmış sayılır. Bu istisna yalnızca o hat için geçerlidir; hemen herkese açık yükleme hâlâ onay ister.
 
 ## Bütçe
 `config/budget.json` içindeki limiti aşma. Her ücretli işlemi `logs/` altına kaydet.

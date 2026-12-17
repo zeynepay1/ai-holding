@@ -160,6 +160,7 @@ def main():
     p.add_argument("klasor", nargs="?", help="workspace/reels/<ad> klasörü")
     p.add_argument("--gizlilik", choices=["private", "unlisted", "public"], default="private")
     p.add_argument("--planla", help="Yayın zamanı, ISO 8601 (ör. 2026-12-20T18:00:00+03:00). Video private yüklenir, o saatte açılır.")
+    p.add_argument("--saat", help="Türkiye saatiyle HH:MM (ör. 17:00). Bugün o saat geçmediyse bugün, geçtiyse yarın yayına açılır. --planla yerine kullanılır.")
     p.add_argument("--dene", action="store_true", help="Hiçbir şey yüklemeden kontrol et ve ne gönderileceğini göster.")
     p.add_argument("--yetkilendir", action="store_true", help="Sadece YouTube hesabına giriş izni al.")
     p.add_argument("--tekrar", action="store_true", help="Daha önce yüklenmiş olsa da yeniden yükle.")
@@ -183,6 +184,19 @@ def main():
     if kayit.exists() and not a.tekrar:
         onceki = json.loads(kayit.read_text(encoding="utf-8"))
         hata(f"Bu video zaten yüklendi: https://youtu.be/{onceki['video_id']} (yine de yüklemek için --tekrar)")
+
+    if a.saat:
+        if a.planla:
+            hata("--saat ve --planla birlikte kullanılmaz.")
+        m = re.fullmatch(r"([01]\d|2[0-3]):([0-5]\d)", a.saat)
+        if not m:
+            hata("--saat HH:MM biçiminde olmalı (ör. 17:00).")
+        tr = dt.timezone(dt.timedelta(hours=3))
+        simdi = dt.datetime.now(tr)
+        hedef = simdi.replace(hour=int(m[1]), minute=int(m[2]), second=0, microsecond=0)
+        if hedef <= simdi + dt.timedelta(minutes=15):
+            hedef += dt.timedelta(days=1)
+        a.planla = hedef.isoformat()
 
     yayin_zamani = None
     if a.planla:

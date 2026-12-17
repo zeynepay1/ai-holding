@@ -150,3 +150,22 @@ Tarih: 2026-12-05 · Konu: karışık · Adet: 10
 - Emu Savaşı: [Britannica](https://www.britannica.com/topic/Emu-War), [National Geographic](https://www.nationalgeographic.com/history/article/australian-emu-war-history), [Wikipedia](https://en.wikipedia.org/wiki/Emu_War)
 - Napolyon ve tavşanlar: [Mental Floss](https://www.mentalfloss.com/article/51364/time-napoleon-was-attacked-rabbits), [Thiébault anıları (archive.org)](https://archive.org/download/mmoires02thieuoft/mmoires02thieuoft.pdf)
 - Wojtek: [Wikipedia](https://en.wikipedia.org/wiki/Wojtek_(bear)), [Britannica](https://www.britannica.com/print/article/2226582), [culture.pl](https://culture.pl/en/article/one-photo-one-story-wojtek-the-soldier-bear)
+
+---
+
+Tarih: 2026-12-17 · Günlük hat (Tiny History Tales) · Adet: 1
+
+## 11. Cırt Cırtın Doğuşu
+- **Hook (0-3 sn):** Pıtraklarla kaplı bir köpek; bir el pıtrağı çekiyor, pıtrak uzayıp "boing" diye geri yapışıyor.
+- **Sahne planı:**
+  1. İsviçre dağlarında bir mühendis köpeğiyle yürüyüşte; çalıların yanından geçerken pıtraklar köpeğe ve pantolona zıplıyor.
+  2. Evde pıtrakları tek tek ayıklıyor; sonuncusu parmağına yapışıp bırakmıyor.
+  3. Pıtrağı mikroskopla inceliyor: uçları minik kanca, kumaşta minik halkalar.
+  4. Kancalı ve halkalı iki bant yapıyor; köpek bandı çekiştiriyor ama bant açılmıyor.
+  5. Bugün: bir ayakkabının bandı "cırrt" diye açılıp kapanıyor.
+- **Ters köşe:** Son karede bir pıtrak yine uçup geliyor ve köpeğin cırt cırtlı tasmasına yapışıyor; köpek göz kırpıyor.
+- **Ekran yazısı (25 kelime):** "Neden çıkmıyorlar?" / "1940'lar, İsviçre dağları." / "Pıtraklar inatla yapışıyordu." / "Mikroskopla baktı: minik kancalar!" / "Kancalı ve halkalı iki bant yaptı." / "1955'te patent aldı." / "Bugün adı: cırt cırt!"
+- **Etiket:** `Belgelenmiş`
+- **Neden kolay çizilir:** İki karakter (adam + köpek), pıtrak = dikenli daire, bant = iki renkli şerit.
+- **Not:** Kaynaklar yürüyüşün yılında ayrışıyor (1941 / 1948); ekrana kesin yıl yazma, "1940'lar" de. Patent yılı (1955) kaynaklarda tutarlı. Marka adını ekranda kullanma, "cırt cırt" de.
+- **Kaynaklar:** [Lemelson-MIT](https://lemelson.mit.edu/resources/george-de-mestral), [Swissinfo](https://www.swissinfo.ch/eng/science/how-a-swiss-invention-hooked-the-world/5653568), [WIPO](https://www.wipo.int/fr/web/ip-advantage/w/stories/the-velcro-ip-story), [APS News](https://www.aps.org/apsnews/2004/02/death-george-mestral-velcro)

@@ -9,4 +9,5 @@ logs/*
 workspace/reels/*/*.mp4
 workspace/reels/*/*.wav
 config/youtube/
+config/telegram/
 workspace/reels/*/yuklendi.json
