@@ -8,3 +8,5 @@ logs/*
 .venv/
 workspace/reels/*/*.mp4
 workspace/reels/*/*.wav
+config/youtube/
+workspace/reels/*/yuklendi.json

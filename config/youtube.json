@@ -1,0 +1,7 @@
+{
+  "made_for_kids": true,
+  "kategori": "1",
+  "varsayilan_aciklama": "Dilsiz kısa çizgi film.",
+  "varsayilan_etiketler": ["çizgi film", "tarih", "shorts"],
+  "not": "made_for_kids: kanal sahibi true/false seçer (YouTube 'çocuklara özel' beyanı). Seçilmeden yükleme yapılmaz. kategori 1 = Film ve Animasyon."
+}

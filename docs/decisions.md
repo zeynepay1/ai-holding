@@ -17,6 +17,11 @@
 10. İzolasyon: ayrı klasör, sınırlı izin; Docker şimdilik yok.
 11. Bütçe koruması: harcamayı kaydeden ve limitte duran basit sayaç.
 
+## Kanal (2026-12-17)
+12. İlk YouTube kanalı: ayrı, deneme amaçlı çocuk kanalı. Her gün farklı bir tarih olayını anlatan bir video.
+13. Videolar YouTube'da "çocuklara özel" (made for kids) işaretlenir. Gelir önceliği yok.
+14. Çocuklara yönelik olmayan normal videolar için ileride ayrı bir kanal açılır.
+
 ## Onay modeli
 - Rutin onay: yayın öncesi final video.
 - Her zaman sorulacaklar: harcama, kurulum/silme, hesap/anahtar, yayın.
