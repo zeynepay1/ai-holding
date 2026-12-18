@@ -11,3 +11,4 @@ workspace/reels/*/*.wav
 config/youtube/
 config/telegram/
 workspace/reels/*/yuklendi.json
+__pycache__/
