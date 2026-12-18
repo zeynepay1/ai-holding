@@ -32,6 +32,9 @@ fi
 ONCEKI=$(wc -l <logs/gunluk.log 2>/dev/null || echo 0)
 
 echo "=== $(date) başladı" >>"$KAYIT"
+
+# Konu seçiminden önce izlenme verisini güncelle (performans.md). Hata hattı durdurmaz.
+.venv/bin/python modules/youtube/istatistik.py >>"$KAYIT" 2>&1 || echo "istatistik alınamadı" >>"$KAYIT"
 claude -p "skills/gunluk-short/SKILL.md dosyasını oku ve bugün ($BUGUN) için adımlarını baştan sona uygula." \
   --permission-mode acceptEdits \
   --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "WebSearch" "WebFetch" \

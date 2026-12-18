@@ -24,7 +24,10 @@ CLIENT_SECRET = AYAR_KLASORU / "client_secret.json"
 TOKEN = AYAR_KLASORU / "token.json"
 AYARLAR = KOK / "config" / "youtube.json"
 LOG = KOK / "logs" / "youtube.log"
-KAPSAM = ["https://www.googleapis.com/auth/youtube.upload"]
+KAPSAM = [
+    "https://www.googleapis.com/auth/youtube.upload",
+    "https://www.googleapis.com/auth/youtube.readonly",  # istatistik.py için
+]
 
 
 def hata(mesaj):
@@ -97,13 +100,17 @@ def videoyu_dogrula(video):
     return gen, yuk, sure
 
 
-def kimlik_al():
+def kimlik_al(yeniden=False):
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from google_auth_oauthlib.flow import InstalledAppFlow
 
     kimlik = None
-    if TOKEN.exists():
+    if TOKEN.exists() and not yeniden:
+        verilen = set(json.loads(TOKEN.read_text(encoding="utf-8")).get("scopes") or [])
+        if not set(KAPSAM) <= verilen:
+            hata("Kayıtlı YouTube izni eksik (yeni izin eklendi). Şunu çalıştır: "
+                 ".venv/bin/python modules/youtube/yukle.py --yetkilendir")
         kimlik = Credentials.from_authorized_user_file(str(TOKEN), KAPSAM)
     if kimlik and kimlik.valid:
         return kimlik
@@ -167,7 +174,7 @@ def main():
     a = p.parse_args()
 
     if a.yetkilendir:
-        kimlik_al()
+        kimlik_al(yeniden=True)
         print(f"Yetki alındı: {TOKEN}")
         return
 
