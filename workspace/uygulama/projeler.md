@@ -5,4 +5,4 @@ Aşamalar: fikir → araştırma → mimari → tasarım → geliştirme → tes
 
 | Ad | Başlangıç | Aşama | Klasör | Not |
 |---|---|---|---|---|
-| degerli-anlar | 2026-12-18 | test bitti; ikon + gizlilik hazır (telefon denemesi, imza, Play hesabı bekliyor) | ~/project/uygulamalar/degerli-anlar | Değer verilen anlar + neden + hatırlatma |
+| degerli-anlar | 2026-12-18 | imzalı AAB hazır (telefon denemesi, Play hesabı bekliyor) | ~/project/uygulamalar/degerli-anlar | Değer verilen anlar + neden + hatırlatma |
