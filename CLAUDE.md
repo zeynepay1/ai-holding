@@ -2,8 +2,14 @@
 
 Bu dosya, projede çalışan tüm ajan/araçlar (Claude Code, Codex vb.) için ortak kuraldır.
 
+## Departmanlar
+- **Reels:** Tiny History Tales günlük Shorts hattı. Skill'ler: `hikaye-fikri`, `short-uret` (v1), `short-uret-v2`, `youtube-yukle`, `gunluk-short`.
+- **Uygulama:** kullanıcı fikir verince uygulama yapar. Giriş noktası `uygulama-yap`; roller: `uygulama-arastirma`, `uygulama-mimari`, `uygulama-tasarim`, `uygulama-gelistir`, `uygulama-test`.
+- Ortak servisler `modules/` altında (`youtube`, `bildirim`). Yapı haritası: `README.md`.
+
 ## Sınırlar
 - Yalnızca bu klasörün içinde çalış. Üst dizinlere ve diğer projelere dokunma.
+- Tek istisna: Uygulama departmanı ürettiği uygulamaları `~/project/uygulamalar/<ad>/` altında, her biri kendi Git deposunda tutar. Oradaki başka klasörlere dokunma.
 - Sistem ayarlarını (WSL, kabuk, global paketler) değiştirme.
 
 ## Onay gerektirenler (her zaman sor)

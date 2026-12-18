@@ -26,6 +26,12 @@
 17. Zamanlayıcı: Windows Görev Zamanlayıcı'da "TinyHistoryTales-Gunluk" görevi, her gün 09:00'da `scripts/gunluk.sh` çalıştırır (WSL boşta kapandığı için cron kullanılmadı). Bilgisayar ve oturum açık olmalı. Sistem ayarı yasağına kullanıcı onayıyla istisna.
 18. Bildirim: Telegram botu. Günlük hat bitince sonuç (link veya hata), ayrıca her gün 15:00'te "TinyHistoryTales-Hatirlatma" görevi o günün videosunu hatırlatır. Anahtar `config/telegram/` (git dışı).
 
+## Uygulama departmanı (2026-12-18)
+19. İkinci departman: Uygulama. Otomatik değil; kullanıcı fikir verince `uygulama-yap` çalışır.
+20. Minimum ekip, beş rol (her biri bir skill): pazar araştırması, mimari, UI/UX tasarım, geliştirme, test ve güvenlik. Mağaza/yayın işleri ilk aşamada geliştiricide.
+21. Onay noktaları: MVP kapsamı, mimari kararları, tasarım taslakları ve push/yayın öncesi.
+22. Her uygulama holding dışında, kendi deposunda: `~/project/uygulamalar/<ad>/`. Holding yalnızca skill'leri ve `workspace/uygulama/projeler.md` takip tablosunu tutar.
+
 ## Onay modeli
 - Rutin onay: yayın öncesi final video.
 - Her zaman sorulacaklar: harcama, kurulum/silme, hesap/anahtar, yayın.
