@@ -5,3 +5,4 @@ Aşamalar: fikir → araştırma → mimari → tasarım → geliştirme → tes
 
 | Ad | Başlangıç | Aşama | Klasör | Not |
 |---|---|---|---|---|
+| degerli-anlar | 2026-12-18 | test (APK hazır) | ~/project/uygulamalar/degerli-anlar | Değer verilen anlar + neden + hatırlatma |
