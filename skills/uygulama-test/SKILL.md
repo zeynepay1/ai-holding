@@ -19,6 +19,13 @@ description: Uygulama departmanı, 5. rol (Test ve Güvenlik). Geliştirilen uyg
    - Bulut veritabanı kuralları herkese açık mı?
    - Bağımlılıklarda bilinen açık var mı (`pip-audit`, `npm audit`, `flutter pub outdated` gibi, araç varsa)?
    - Toplanan kişisel veri gerçekten gerekli mi, nerede saklanıyor?
+   - **Sunucu/hesap varsa: yapay zekâ ile yazılan uygulamalarda sık atlanan 5 açık** (kullanıcının önerisi, 2026-12-19). Her biri için "nasıl denendi" yaz:
+     1. **IDOR (nesne düzeyinde yetki):** Kimliği/adresi değiştirerek başka kullanıcının kaydı okunabiliyor ya da değiştirilebiliyor mu? İkinci bir test hesabıyla dene. Önlem: her istekte "bu kayıt bu kullanıcının mı?" sunucuda kontrol edilir.
+     2. **Mass Assignment:** İstek gövdesine fazladan alan (`rol`, `admin`, `fiyat`, `kullanici_id`) eklenince kaydediliyor mu? Önlem: yazılabilir alanlar için izin listesi.
+     3. **Yetkinin istemcide yapılması:** Gizlenen buton ya da ekran, API doğrudan çağrılınca çalışıyor mu? Önlem: yetki sunucuda; rol tabanlı erişim (RBAC).
+     4. **Race condition:** Aynı istek aynı anda iki kez gönderilince (kupon, bakiye, stok, oy) iki kez işleniyor mu? Önlem: atomik işlem, kilit ya da benzersizlik kısıtı.
+     5. **RLS / veritabanı kuralı hatası (Supabase, Firebase vb.):** Tablolar varsayılan olarak kapalı mı? Anonim anahtarla başkasının satırı okunabiliyor mu? Önlem: varsayılan ret, en az yetki.
+   - **Sunucusuz, yalnızca cihazda çalışan uygulamada** yukarıdaki 5 madde "uygulanamaz, nedeni" diye yazılır. Onların yerine şunlar kontrol edilir: dışa açık bileşenler (exported), istenen izinler, yedekleme (`allowBackup`), kilit ekranında bildirim içeriği, imza anahtarının depo dışında olması.
 5. **Puanlama:** Her bulgu: Kritik / Yüksek / Orta / Düşük, nasıl tekrarlanır, önerilen düzeltme.
 
 ## Çıktı
