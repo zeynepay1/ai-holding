@@ -28,7 +28,7 @@ Kurallar: `CLAUDE.md`. Kararlar: `docs/decisions.md`.
 │   ├── scripts/                   Zamanlanmış görevlerin çalıştırdığı betikler
 │   ├── config/                    Ayarlar; youtube/ ve telegram/ gizli, git dışı
 │   ├── docs/decisions.md          Karar kaydı
-│   ├── arsiv/                     Emekli sürümler (short-uret-v1)
+│   ├── arsiv/                     Emekli sürümler (short-uret-v1, v1 deneme videosu)
 │   └── logs/                      Çalıştırma kayıtları (git dışı)
 └── urunler/                       Departmanların ürettikleri, her biri kendi Git deposu
     ├── uygulamalar/               degerli-anlar, degerli-anlar-gizlilik

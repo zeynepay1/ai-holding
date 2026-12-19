@@ -12,3 +12,5 @@ departmanlar/reels/muzik/*
 departmanlar/reels/videolar/*/*.mp4
 departmanlar/reels/videolar/*/*.wav
 departmanlar/reels/videolar/*/yuklendi.json
+arsiv/videolar/*/*.mp4
+arsiv/videolar/*/*.wav
