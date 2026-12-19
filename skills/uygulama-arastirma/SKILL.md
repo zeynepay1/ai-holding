@@ -7,7 +7,7 @@ description: Uygulama departmanı, 1. rol (Pazar Araştırması). Kullanıcını
 
 ## Girdi
 - Uygulama fikri ve kısa adı (`<ad>`, küçük harf, tire ile: `ders-takip`).
-- `~/project/uygulamalar/<ad>/docs/00-fikir.md` varsa oradan oku.
+- `~/project/urunler/uygulamalar/<ad>/docs/00-fikir.md` varsa oradan oku.
 
 ## Yap
 1. **Benzerleri bul:** Web'de, Google Play ve App Store listelerinde ve web uygulamalarında en az 5 benzer uygulama ara. Her biri için: ad, platform, ücret modeli, puan ve indirme sayısı (sayfada yazıyorsa), öne çıkan 3 özellik, kullanıcı yorumlarındaki en sık 2 şikâyet.
@@ -18,7 +18,7 @@ description: Uygulama departmanı, 1. rol (Pazar Araştırması). Kullanıcını
 6. **MVP kapsamı:** İlk sürümde mutlaka olması gereken en fazla 5 özellik, sonraya bırakılacaklar ayrı liste.
 
 ## Çıktı
-`~/project/uygulamalar/<ad>/docs/01-arastirma.md`. Sonunda 3 maddelik özet.
+`~/project/urunler/uygulamalar/<ad>/docs/01-arastirma.md`. Sonunda 3 maddelik özet.
 
 ## Kurallar
 - Doğrulanmamış sayı yazma. Kaynak sayfanın adını yaz, uydurma.

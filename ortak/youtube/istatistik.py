@@ -1,10 +1,10 @@
-"""Yüklenen videoların YouTube istatistiklerini çekip workspace/reels/performans.md yazar.
+"""Yüklenen videoların YouTube istatistiklerini çekip departmanlar/reels/performans.md yazar.
 
-Günlük hat (gunluk-short) bu dosyayı okuyup hangi kategori ve başlık tarzının
+Günlük hat (reels-gunluk) bu dosyayı okuyup hangi kategori ve başlık tarzının
 tuttuğuna göre sonraki konuyu seçer.
 
 Kullanım (proje kökünden):
-  .venv/bin/python modules/youtube/istatistik.py
+  .venv/bin/python ortak/youtube/istatistik.py
 """
 
 import datetime as dt
@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from yukle import KOK, kimlik_al  # noqa: E402
 
 YLOG = KOK / "logs" / "youtube.log"
-CIKTI = KOK / "workspace" / "reels" / "performans.md"
+CIKTI = KOK / "departmanlar" / "reels" / "performans.md"
 
 
 def yuklenenler():

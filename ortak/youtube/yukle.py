@@ -1,10 +1,10 @@
 """YouTube'a Short yükler.
 
 Kullanım (proje kökünden):
-  .venv/bin/python modules/youtube/yukle.py --yetkilendir
-  .venv/bin/python modules/youtube/yukle.py workspace/reels/emu-savasi-v2 --dene
-  .venv/bin/python modules/youtube/yukle.py workspace/reels/emu-savasi-v2
-  .venv/bin/python modules/youtube/yukle.py workspace/reels/emu-savasi-v2 --planla 2026-12-20T18:00:00+03:00
+  .venv/bin/python ortak/youtube/yukle.py --yetkilendir
+  .venv/bin/python ortak/youtube/yukle.py departmanlar/reels/videolar/emu-savasi-v2 --dene
+  .venv/bin/python ortak/youtube/yukle.py departmanlar/reels/videolar/emu-savasi-v2
+  .venv/bin/python ortak/youtube/yukle.py departmanlar/reels/videolar/emu-savasi-v2 --planla 2026-12-20T18:00:00+03:00
 
 Varsayılan gizlilik: private. Herkese açık yayın yalnızca --gizlilik public ile olur.
 Gizli anahtarlar config/youtube/ altında durur ve git'e girmez.
@@ -110,7 +110,7 @@ def kimlik_al(yeniden=False):
         verilen = set(json.loads(TOKEN.read_text(encoding="utf-8")).get("scopes") or [])
         if not set(KAPSAM) <= verilen:
             hata("Kayıtlı YouTube izni eksik (yeni izin eklendi). Şunu çalıştır: "
-                 ".venv/bin/python modules/youtube/yukle.py --yetkilendir")
+                 ".venv/bin/python ortak/youtube/yukle.py --yetkilendir")
         kimlik = Credentials.from_authorized_user_file(str(TOKEN), KAPSAM)
     if kimlik and kimlik.valid:
         return kimlik
@@ -164,7 +164,7 @@ def yukle(video, bilgi, gizlilik, yayin_zamani, cocuklara_yonelik, kategori):
 
 def main():
     p = argparse.ArgumentParser(description="YouTube'a Short yükler (varsayılan: private).")
-    p.add_argument("klasor", nargs="?", help="workspace/reels/<ad> klasörü")
+    p.add_argument("klasor", nargs="?", help="departmanlar/reels/videolar/<ad> klasörü")
     p.add_argument("--gizlilik", choices=["private", "unlisted", "public"], default="private")
     p.add_argument("--planla", help="Yayın zamanı, ISO 8601 (ör. 2026-12-20T18:00:00+03:00). Video private yüklenir, o saatte açılır.")
     p.add_argument("--saat", help="Türkiye saatiyle HH:MM (ör. 17:00). Bugün o saat geçmediyse bugün, geçtiyse yarın yayına açılır. --planla yerine kullanılır.")

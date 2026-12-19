@@ -1,19 +1,19 @@
 ---
-name: short-uret-v2
-description: short-uret'in geliştirme sürümü. Seçilmiş hikâye fikrinden daha akıcı animasyon ve gerçek müzikle 30 saniyelik dilsiz çizgi film Short'u üretir. v1 yerine denemek için kullan.
+name: reels-short-uret
+description: Tiny History Tales video üreticisi (eski adı short-uret-v2). Seçilmiş hikâye fikrinden daha akıcı animasyon ve gerçek müzikle 30 saniyelik dilsiz çizgi film Short'u üretir. Günlük hat bunu kullanır.
 ---
 
-# Short Üret v2 (geliştirme sürümü)
+# Reels: Short Üret
 
-`skills/short-uret` (v1) kararlı sürümdür. Ona ve onun çıktılarına dokunma.
-Bu skill aynı hattı daha kaliteli yapmayı dener. Çıktıyı her zaman ayrı klasöre yaz.
+`arsiv/short-uret-v1` emekli ilk sürümdür; ona ve onun çıktılarına dokunma.
+Her video ayrı bir klasöre yazılır.
 
 ## Girdi
-- Fikir numarası veya adı (`workspace/reels/fikirler.md` içinden). Verilmediyse sor.
-- İsteğe bağlı müzik: `workspace/inbox/` içindeki ses dosyası (mp3, wav, m4a). Yoksa kodla basit müzik üret ve bunu kullanıcıya söyle.
+- Fikir numarası veya adı (`departmanlar/reels/fikirler.md` içinden). Verilmediyse sor.
+- İsteğe bağlı müzik: `departmanlar/reels/muzik/` içindeki ses dosyası (mp3, wav, m4a). Yoksa kodla basit müzik üret ve bunu kullanıcıya söyle.
 
 ## Çıktı klasörü
-`workspace/reels/<kisa-ad>-v2/`. v1 klasörüne yazma.
+`departmanlar/reels/videolar/<kisa-ad>-v2/`. v1 klasörüne yazma.
 
 ## v1'den farklar
 
@@ -60,5 +60,5 @@ Ara aşamalarda sormadan ilerle. Sadece "Dur ve sor" maddelerinde dur.
 - Var olan karakter, marka, film veya ünlü kullanma.
 - Doğrulanmamış kesin sayı veya iddiayı ekrana yazma. Fikirdeki "Not" satırlarına uy.
 - `Rivayet` etiketli fikirlerde ekranda "rivayete göre" ibaresi küçük yazıyla yer alsın.
-- Müziği internetten kendin indirme. Sadece kullanıcının `workspace/inbox/` içine koyduğunu kullan.
+- Müziği internetten kendin indirme. Sadece kullanıcının `departmanlar/reels/muzik/` içine koyduğunu kullan.
 - Proje klasörünün dışına yazma, `.env` okuma, sudo kullanma.

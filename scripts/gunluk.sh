@@ -17,7 +17,7 @@ KAYIT="logs/gunluk/$BUGUN.log"
 exec 9>logs/gunluk/.kilit
 flock -n 9 || { echo "Zaten çalışıyor." >>"$KAYIT"; exit 0; }
 
-bildir() { .venv/bin/python modules/bildirim/telegram.py "$1" >>"$KAYIT" 2>&1 || true; }
+bildir() { .venv/bin/python ortak/bildirim/telegram.py "$1" >>"$KAYIT" 2>&1 || true; }
 
 # Sıradaki 17:00 (TR) yayın saatine zaten bir video planlandıysa çık.
 # (yukle.py --saat ile aynı kural: 15 dakikadan az kaldıysa ertesi gün.)
@@ -34,8 +34,8 @@ ONCEKI=$(wc -l <logs/gunluk.log 2>/dev/null || echo 0)
 echo "=== $(date) başladı" >>"$KAYIT"
 
 # Konu seçiminden önce izlenme verisini güncelle (performans.md). Hata hattı durdurmaz.
-.venv/bin/python modules/youtube/istatistik.py >>"$KAYIT" 2>&1 || echo "istatistik alınamadı" >>"$KAYIT"
-claude -p "skills/gunluk-short/SKILL.md dosyasını oku ve bugün ($BUGUN) için adımlarını baştan sona uygula." \
+.venv/bin/python ortak/youtube/istatistik.py >>"$KAYIT" 2>&1 || echo "istatistik alınamadı" >>"$KAYIT"
+claude -p "skills/reels-gunluk/SKILL.md dosyasını oku ve bugün ($BUGUN) için adımlarını baştan sona uygula." \
   --permission-mode acceptEdits \
   --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "WebSearch" "WebFetch" \
     "Bash(.venv/bin/python:*)" "Bash(ffmpeg:*)" "Bash(ffprobe:*)" "Bash(fc-list:*)" \

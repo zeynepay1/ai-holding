@@ -1,14 +1,14 @@
 ---
-name: youtube-yukle
-description: Bitmiş bir Short'u (workspace/reels/<ad>/video.mp4) YouTube'a yükler. Varsayılan gizli (private); herkese açık yayın yalnızca kullanıcı onayıyla.
+name: reels-youtube-yukle
+description: Bitmiş bir Short'u (departmanlar/reels/videolar/<ad>/video.mp4) YouTube'a yükler. Varsayılan gizli (private); herkese açık yayın yalnızca kullanıcı onayıyla.
 ---
 
 # YouTube'a Yükle
 
-Betik: `modules/youtube/yukle.py`. Proje kökünden `.venv/bin/python` ile çalıştır.
+Betik: `ortak/youtube/yukle.py`. Proje kökünden `.venv/bin/python` ile çalıştır.
 
 ## Girdi
-- Video klasörü: `workspace/reels/<ad>/` (içinde `video.mp4` ve `sahne.md`).
+- Video klasörü: `departmanlar/reels/videolar/<ad>/` (içinde `video.mp4` ve `sahne.md`).
 - İsteğe bağlı `yukleme.json`: `{"baslik": "...", "aciklama": "...", "etiketler": ["..."]}`.
   Yoksa başlık `sahne.md`'nin ilk satırından alınır. `#Shorts` otomatik eklenir.
 
@@ -27,7 +27,7 @@ Betik: `modules/youtube/yukle.py`. Proje kökünden `.venv/bin/python` ile çal�
 1. Google Cloud Console'da bir proje aç, "YouTube Data API v3"ü etkinleştir.
 2. OAuth izin ekranını ayarla, kendi Google hesabını test kullanıcısı olarak ekle.
 3. "Desktop app" türünde OAuth istemcisi oluştur, JSON'u indir ve `config/youtube/client_secret.json` olarak kaydet.
-4. `.venv/bin/python modules/youtube/yukle.py --yetkilendir` çalıştır; çıkan adresi Windows tarayıcısında açıp izin ver.
+4. `.venv/bin/python ortak/youtube/yukle.py --yetkilendir` çalıştır; çıkan adresi Windows tarayıcısında açıp izin ver.
 
 Not: Google'ın denetiminden (audit) geçmemiş API projeleriyle yüklenen videolar YouTube tarafından gizli tutulabilir. Herkese açık otomatik yayın için bu denetime başvurmak gerekebilir.
 

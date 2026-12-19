@@ -9,8 +9,8 @@ Kullanıcı fikir verdiğinde çalışır; zamanlanmış veya otomatik değildir
 
 ## Başlangıç
 1. Fikri bir paragrafta özetle, kısa ad öner (`<ad>`: küçük harf, tire).
-2. `~/project/uygulamalar/<ad>/docs/00-fikir.md` yaz: fikir, hedef kullanıcı, kullanıcının özel istekleri.
-3. `workspace/uygulama/projeler.md` tablosuna satır ekle (ad, tarih, aşama, klasör).
+2. `~/project/urunler/uygulamalar/<ad>/docs/00-fikir.md` yaz: fikir, hedef kullanıcı, kullanıcının özel istekleri.
+3. `departmanlar/uygulama/projeler.md` tablosuna satır ekle (ad, tarih, aşama, klasör).
 
 ## Akış
 | # | Rol (skill) | Çıktı | Sonra |

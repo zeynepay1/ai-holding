@@ -5,14 +5,14 @@ description: Seçilmiş bir hikâye fikrinden 30 saniyelik dilsiz çizgi film Sh
 
 # Short Üret
 
-`workspace/reels/fikirler.md` içinden seçilmiş fikri alıp dikey, dilsiz, 30 saniyelik bir MP4'e çevirir.
+`departmanlar/reels/fikirler.md` içinden seçilmiş fikri alıp dikey, dilsiz, 30 saniyelik bir MP4'e çevirir.
 
 ## Girdi
 - Fikir numarası veya adı. Verilmediyse sor, tahmin etme.
 - Fikir `fikirler.md` içinde yoksa dur ve sor.
 
 ## Çalışma klasörü
-Her video için `workspace/reels/<kisa-ad>/` aç. Tüm ara ve son dosyalar buraya gider.
+Her video için `departmanlar/reels/videolar/<kisa-ad>/` aç. Tüm ara ve son dosyalar buraya gider.
 Proje klasörünün dışına hiçbir şey yazma.
 
 ## Aşamalar

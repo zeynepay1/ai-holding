@@ -6,7 +6,7 @@ description: Uygulama departmanı, 5. rol (Test ve Güvenlik). Geliştirilen uyg
 # Test ve Güvenlik
 
 ## Girdi
-`~/project/uygulamalar/<ad>/` deposu ve `docs/01..04` belgeleri.
+`~/project/urunler/uygulamalar/<ad>/` deposu ve `docs/01..04` belgeleri.
 
 ## Yap
 1. **Otomatik testler:** Tüm testleri ve linter/analiz aracını çalıştır. Çıktıyı özetle.
@@ -29,7 +29,7 @@ description: Uygulama departmanı, 5. rol (Test ve Güvenlik). Geliştirilen uyg
 5. **Puanlama:** Her bulgu: Kritik / Yüksek / Orta / Düşük, nasıl tekrarlanır, önerilen düzeltme.
 
 ## Çıktı
-`~/project/uygulamalar/<ad>/docs/05-test-raporu.md`. En üstte: "Yayına hazır mı? Evet / Hayır" ve nedeni.
+`~/project/urunler/uygulamalar/<ad>/docs/05-test-raporu.md`. En üstte: "Yayına hazır mı? Evet / Hayır" ve nedeni.
 Kritik veya Yüksek bulgu varsa yayına hazır değildir; düzeltme listesini `uygulama-gelistir`'e geri ver.
 
 ## Kurallar

@@ -4,11 +4,11 @@ Kurulum (bir kez):
   1. Telegram'da @BotFather ile bot oluştur, anahtarı (token) al.
   2. Anahtarı config/telegram/token.txt dosyasına tek satır olarak yaz.
   3. Telegram'da kendi botuna herhangi bir mesaj at (ör. "merhaba").
-  4. .venv/bin/python modules/bildirim/telegram.py --kur
+  4. .venv/bin/python ortak/bildirim/telegram.py --kur
      (sohbet numarasını bulup config/telegram/chat_id.txt dosyasına yazar)
 
 Kullanım:
-  .venv/bin/python modules/bildirim/telegram.py "mesaj"
+  .venv/bin/python ortak/bildirim/telegram.py "mesaj"
 """
 
 import json

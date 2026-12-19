@@ -9,7 +9,7 @@ description: Uygulama departmanı, 4. rol (Geliştirici). Mimari ve tasarım bel
 `docs/02-mimari.md` ve `docs/03-tasarim.md`. Bunlar yoksa başlama, yöneticiye bildir.
 
 ## Yer
-- Her uygulama ayrı bir depo: `~/project/uygulamalar/<ad>/` (`git init`, varsayılan dal `main`).
+- Her uygulama ayrı bir depo: `~/project/urunler/uygulamalar/<ad>/` (`git init`, varsayılan dal `main`).
 - AI Holding klasörünün içine uygulama kodu yazma.
 
 ## Yap

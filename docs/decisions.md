@@ -30,7 +30,13 @@
 19. İkinci departman: Uygulama. Otomatik değil; kullanıcı fikir verince `uygulama-yap` çalışır.
 20. Minimum ekip, beş rol (her biri bir skill): pazar araştırması, mimari, UI/UX tasarım, geliştirme, test ve güvenlik. Mağaza/yayın işleri ilk aşamada geliştiricide.
 21. Onay noktaları: MVP kapsamı, mimari kararları, tasarım taslakları ve push/yayın öncesi.
-22. Her uygulama holding dışında, kendi deposunda: `~/project/uygulamalar/<ad>/`. Holding yalnızca skill'leri ve `workspace/uygulama/projeler.md` takip tablosunu tutar.
+22. Her uygulama holding dışında, kendi deposunda (2026-12-19 itibarıyla `~/project/urunler/uygulamalar/<ad>/`, bkz. 25). Holding yalnızca skill'leri ve `departmanlar/uygulama/projeler.md` takip tablosunu tutar.
+
+## Yeniden düzenleme (2026-12-19, kullanıcı onayıyla)
+23. Her departmanın klasörü `departmanlar/<ad>/` (README, takip dosyaları, çalışma klasörleri). `workspace/` kaldırıldı: boş `output/` silindi, `inbox/` → `departmanlar/reels/muzik/`, videolar → `departmanlar/reels/videolar/`.
+24. Skill'ler `skills/` altında tek düz liste kalır (Claude yalnızca tek seviyeyi bulur); departman adın önekiyle belirtilir: `reels-`, `uygulama-`, `web-`. Ortak kod `modules/` → `ortak/`.
+25. Ürünler `~/project/urunler/<tür>/<ad>/` altında (`uygulamalar/`, `web-siteleri/`), her biri kendi deposunda. `CLAUDE.md` sınır istisnası buna göre güncellendi.
+26. `short-uret` v1 emekli: `arsiv/short-uret-v1`. Günlük hattın kullandığı `short-uret-v2`, `reels-short-uret` adını aldı (yeni video klasörleri yine `-v2` ekiyle adlanabilir).
 
 ## Onay modeli
 - Rutin onay: yayın öncesi final video.

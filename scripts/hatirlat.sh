@@ -22,4 +22,4 @@ else
   MESAJ="⚠️ Bugün 17:00 için planlanmış video yok. Sabahki çalışmanın kaydına bak: logs/gunluk.log"
 fi
 
-.venv/bin/python modules/bildirim/telegram.py "$MESAJ"
+.venv/bin/python ortak/bildirim/telegram.py "$MESAJ"

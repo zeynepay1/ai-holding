@@ -6,7 +6,7 @@ description: Uygulama departmanı, 2. rol (Mimari). Araştırma ve MVP kapsamın
 # Mimari
 
 ## Girdi
-`~/project/uygulamalar/<ad>/docs/01-arastirma.md` (özellikle MVP kapsamı).
+`~/project/urunler/uygulamalar/<ad>/docs/01-arastirma.md` (özellikle MVP kapsamı).
 
 ## Karar verilecek konular
 Her konu için seçenekleri, seçimi ve tek cümlelik gerekçeyi yaz.
@@ -29,7 +29,7 @@ Her konu için seçenekleri, seçimi ve tek cümlelik gerekçeyi yaz.
 - Kişisel veri tutuluyorsa nerede saklanacağını ve nasıl korunacağını yaz.
 
 ## Çıktı
-`~/project/uygulamalar/<ad>/docs/02-mimari.md`:
+`~/project/urunler/uygulamalar/<ad>/docs/02-mimari.md`:
 1. Karar tablosu (konu, seçim, gerekçe).
 2. Klasör yapısı ve kullanılacak paketler (sürümleriyle).
 3. Veri modeli: tablolar/koleksiyonlar ve alanlar.

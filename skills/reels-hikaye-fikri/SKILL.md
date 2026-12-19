@@ -1,5 +1,5 @@
 ---
-name: hikaye-fikri
+name: reels-hikaye-fikri
 description: AI Reels için özgün, dilsiz çizgi film Short hikâye fikirleri üretir. Kullanıcı yeni video fikri istediğinde kullan.
 ---
 
@@ -31,6 +31,6 @@ description: AI Reels için özgün, dilsiz çizgi film Short hikâye fikirleri 
 - Ücretli araç, API veya harcama gerektiren fikir önerme.
 
 ## Çıktı
-- Fikirleri `workspace/reels/fikirler.md` dosyasına yaz.
+- Fikirleri `departmanlar/reels/fikirler.md` dosyasına yaz.
 - Sonunda en güçlü 1 fikri öner ve nedenini tek cümleyle söyle.
 - Kullanıcıdan seçim iste. Seçim gelmeden sonraki aşamaya geçme.

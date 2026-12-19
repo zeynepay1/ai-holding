@@ -2,14 +2,20 @@
 
 Bu dosya, projede çalışan tüm ajan/araçlar (Claude Code, Codex vb.) için ortak kuraldır.
 
+## Yapı
+- Her departmanın açıklaması, takip dosyaları ve çalışma klasörleri `departmanlar/<ad>/` altında. Önce oradaki `README.md`'yi oku.
+- Skill'ler `skills/` altında tek düz liste. Ad departman önekiyle başlar: `reels-`, `uygulama-`, `web-`.
+- Ortak kod `ortak/` altında (`youtube`, `bildirim`). Emekli sürümler `arsiv/` altında.
+- Harita: `README.md`.
+
 ## Departmanlar
-- **Reels:** Tiny History Tales günlük Shorts hattı. Skill'ler: `hikaye-fikri`, `short-uret` (v1), `short-uret-v2`, `youtube-yukle`, `gunluk-short`.
-- **Uygulama:** kullanıcı fikir verince uygulama yapar. Giriş noktası `uygulama-yap`; roller: `uygulama-arastirma`, `uygulama-mimari`, `uygulama-tasarim`, `uygulama-gelistir`, `uygulama-test`.
-- Ortak servisler `modules/` altında (`youtube`, `bildirim`). Yapı haritası: `README.md`.
+- **Reels:** Tiny History Tales günlük Shorts hattı. Giriş noktası `reels-gunluk`. Diğerleri: `reels-hikaye-fikri`, `reels-short-uret`, `reels-youtube-yukle`.
+- **Uygulama:** kullanıcı fikir verince uygulama yapar. Giriş noktası `uygulama-yap`. Roller: `uygulama-arastirma`, `uygulama-mimari`, `uygulama-tasarim`, `uygulama-gelistir`, `uygulama-test`.
+- **Web:** kuruluyor.
 
 ## Sınırlar
 - Yalnızca bu klasörün içinde çalış. Üst dizinlere ve diğer projelere dokunma.
-- Tek istisna: Uygulama departmanı ürettiği uygulamaları `~/project/uygulamalar/<ad>/` altında, her biri kendi Git deposunda tutar. Oradaki başka klasörlere dokunma.
+- Tek istisna: departmanların ürettiği ürünler `~/project/urunler/<tür>/<ad>/` altında, her biri kendi Git deposunda durur (uygulamalar: `urunler/uygulamalar/`, web siteleri: `urunler/web-siteleri/`). Oradaki başka klasörlere dokunma.
 - Sistem ayarlarını (WSL, kabuk, global paketler) değiştirme.
 
 ## Onay gerektirenler (her zaman sor)
@@ -20,7 +26,7 @@ Bu dosya, projede çalışan tüm ajan/araçlar (Claude Code, Codex vb.) için o
 
 ## Rutin onay noktası
 Yayın öncesi final video. Ara aşamalar sormadan ilerler.
-İstisna (2026-12-17, kullanıcı onayıyla): Tiny History Tales günlük hattı (`skills/gunluk-short`) videoyu gizli + zamanlı (17:00) yükler. Kullanıcı o saate kadar Studio'dan durdurabilir; durdurmazsa yayın onaylanmış sayılır. Bu istisna yalnızca o hat için geçerlidir; hemen herkese açık yükleme hâlâ onay ister.
+İstisna (2026-12-17, kullanıcı onayıyla): Tiny History Tales günlük hattı (`skills/reels-gunluk`) videoyu gizli + zamanlı (17:00) yükler. Kullanıcı o saate kadar Studio'dan durdurabilir; durdurmazsa yayın onaylanmış sayılır. Bu istisna yalnızca o hat için geçerlidir; hemen herkese açık yükleme hâlâ onay ister.
 
 ## Bütçe
 `config/budget.json` içindeki limiti aşma. Her ücretli işlemi `logs/` altına kaydet.
@@ -29,4 +35,4 @@ Yayın öncesi final video. Ara aşamalar sormadan ilerler.
 - Skill-first: işi önce skill olarak tanımla. Ayrı ajan yalnızca gerekçeyle önerilir.
 - Gereksiz teknoloji ekleme. Küçük ve minimal ilerle.
 - Kararlar `docs/decisions.md` içinde kayıtlıdır; onaysız değiştirme.
-- skills/short-uret kararlı v1 sürümüdür; onay olmadan değiştirme. Geliştirme skills/short-uret-v2 içinde yapılır.
+- `skills/reels-short-uret` günlük hattın kullandığı sürümdür; büyük değişiklikten önce onay al ve bir deneme videosuyla dene. `arsiv/` altındakiler değiştirilmez.

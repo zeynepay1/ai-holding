@@ -1,14 +1,14 @@
 .env
-workspace/output/*
-!workspace/output/.gitkeep
-workspace/inbox/*
-!workspace/inbox/.gitkeep
+.venv/
+__pycache__/
 logs/*
 !logs/.gitkeep
-.venv/
-workspace/reels/*/*.mp4
-workspace/reels/*/*.wav
 config/youtube/
 config/telegram/
-workspace/reels/*/yuklendi.json
-__pycache__/
+
+# Reels: büyük ve yeniden üretilebilir dosyalar, yükleme kimlikleri
+departmanlar/reels/muzik/*
+!departmanlar/reels/muzik/.gitkeep
+departmanlar/reels/videolar/*/*.mp4
+departmanlar/reels/videolar/*/*.wav
+departmanlar/reels/videolar/*/yuklendi.json

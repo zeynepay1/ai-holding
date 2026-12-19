@@ -17,7 +17,7 @@ description: Uygulama departmanı, 3. rol (UI/UX Tasarım). MVP için ekranları
 6. **Erişilebilirlik:** Dokunma alanları en az 44 px, metinler ölçeklenebilir, ikonların yazılı karşılığı var.
 
 ## Çıktı
-`~/project/uygulamalar/<ad>/docs/03-tasarim.md` ve `docs/tasarim/` taslakları.
+`~/project/urunler/uygulamalar/<ad>/docs/03-tasarim.md` ve `docs/tasarim/` taslakları.
 
 ## Kurallar
 - Rakip uygulamaların görsellerini, logolarını veya birebir ekranlarını kopyalama.
