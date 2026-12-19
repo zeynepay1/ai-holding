@@ -42,6 +42,9 @@
 27. `reels-kitle-arastirma`: web'de kitleyi, benzer içerikleri, özel günleri ve hashtag/etiketleri araştırıp `departmanlar/reels/kitle.md` (konu havuzu + hashtag rehberi) yazar. Ayrı zamanlayıcı yok: `reels-gunluk`, rapor 7 günden eskiyse önce bunu çalıştırır.
 28. Günlük hat konu adaylarını önce bu havuzdan alır; açıklamaya rehberden `#Shorts` dahil 3-5 ilgili hashtag ekler. Popüler ama ilgisiz hashtag kullanılmaz.
 
+## Token tasarrufu (2026-12-19, kullanıcı isteğiyle)
+29. Token kuralları `CLAUDE.md` "Token tasarrufu" bölümünde. Günlük hat (`scripts/gunluk.sh`) Opus yerine `--model sonnet` ile çalışır; video kalitesi düşerse kullanıcıya sorularak geri alınır.
+
 ## Onay modeli
 - Rutin onay: yayın öncesi final video.
 - Her zaman sorulacaklar: harcama, kurulum/silme, hesap/anahtar, yayın.

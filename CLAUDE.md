@@ -31,6 +31,15 @@ Yayın öncesi final video. Ara aşamalar sormadan ilerler.
 ## Bütçe
 `config/budget.json` içindeki limiti aşma. Her ücretli işlemi `logs/` altına kaydet.
 
+## Token tasarrufu
+- Cevaplar kısa ve sade olsun; aynı şeyi tekrar özetleme.
+- Gereksiz dosya okuma: önce `README.md` ve ilgili departman `README.md`'si, sonra yalnızca gereken dosya (büyük dosyada yalnızca ilgili kısım).
+- Aynı aramayı, aynı komutu veya aynı web sayfasını tekrar çalıştırma; sonucu bir kez al, kullan.
+- Ekran görüntüsü yerine sayfa metni oku; görsel yalnızca gerçekten gerektiğinde.
+- Alt ajan (subagent) ve paralel oturum yalnızca kullanıcı isterse.
+- Rutin, gözetimsiz işler daha ucuz modelle çalışır (günlük hat: `--model sonnet`). Kalite düşerse kullanıcıya sorulup değiştirilir.
+- Uzun sohbetler ara ara özetlenip yeni oturuma geçilir.
+
 ## Çalışma tarzı
 - Skill-first: işi önce skill olarak tanımla. Ayrı ajan yalnızca gerekçeyle önerilir.
 - Gereksiz teknoloji ekleme. Küçük ve minimal ilerle.

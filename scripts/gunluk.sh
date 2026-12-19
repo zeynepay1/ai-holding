@@ -36,7 +36,7 @@ echo "=== $(date) başladı" >>"$KAYIT"
 # Konu seçiminden önce izlenme verisini güncelle (performans.md). Hata hattı durdurmaz.
 .venv/bin/python ortak/youtube/istatistik.py >>"$KAYIT" 2>&1 || echo "istatistik alınamadı" >>"$KAYIT"
 claude -p "skills/reels-gunluk/SKILL.md dosyasını oku ve bugün ($BUGUN) için adımlarını baştan sona uygula." \
-  --permission-mode acceptEdits \
+  --model sonnet --permission-mode acceptEdits \
   --allowedTools "Read" "Write" "Edit" "Glob" "Grep" "WebSearch" "WebFetch" \
     "Bash(.venv/bin/python:*)" "Bash(ffmpeg:*)" "Bash(ffprobe:*)" "Bash(fc-list:*)" \
     "Bash(ls:*)" "Bash(mkdir:*)" "Bash(date:*)" "Bash(cat:*)" "Bash(head:*)" "Bash(tail:*)" "Bash(grep:*)" \
