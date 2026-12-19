@@ -9,7 +9,7 @@ Bu dosya, projede çalışan tüm ajan/araçlar (Claude Code, Codex vb.) için o
 - Harita: `README.md`.
 
 ## Departmanlar
-- **Reels:** Tiny History Tales günlük Shorts hattı. Giriş noktası `reels-gunluk`. Diğerleri: `reels-hikaye-fikri`, `reels-short-uret`, `reels-youtube-yukle`.
+- **Reels:** Tiny History Tales günlük Shorts hattı. Giriş noktası `reels-gunluk`. Diğerleri: `reels-kitle-arastirma`, `reels-hikaye-fikri`, `reels-short-uret`, `reels-youtube-yukle`.
 - **Uygulama:** kullanıcı fikir verince uygulama yapar. Giriş noktası `uygulama-yap`. Roller: `uygulama-arastirma`, `uygulama-mimari`, `uygulama-tasarim`, `uygulama-gelistir`, `uygulama-test`.
 - **Web:** kuruluyor.
 

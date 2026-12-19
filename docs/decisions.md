@@ -38,6 +38,10 @@
 25. Ürünler `~/project/urunler/<tür>/<ad>/` altında (`uygulamalar/`, `web-siteleri/`), her biri kendi deposunda. `CLAUDE.md` sınır istisnası buna göre güncellendi.
 26. `short-uret` v1 emekli: `arsiv/short-uret-v1`. Günlük hattın kullandığı `short-uret-v2`, `reels-short-uret` adını aldı (yeni video klasörleri yine `-v2` ekiyle adlanabilir).
 
+## Kitle araştırması (2026-12-19, kullanıcı onayıyla)
+27. `reels-kitle-arastirma`: web'de kitleyi, benzer içerikleri, özel günleri ve hashtag/etiketleri araştırıp `departmanlar/reels/kitle.md` (konu havuzu + hashtag rehberi) yazar. Ayrı zamanlayıcı yok: `reels-gunluk`, rapor 7 günden eskiyse önce bunu çalıştırır.
+28. Günlük hat konu adaylarını önce bu havuzdan alır; açıklamaya rehberden `#Shorts` dahil 3-5 ilgili hashtag ekler. Popüler ama ilgisiz hashtag kullanılmaz.
+
 ## Onay modeli
 - Rutin onay: yayın öncesi final video.
 - Her zaman sorulacaklar: harcama, kurulum/silme, hesap/anahtar, yayın.

@@ -1,6 +1,6 @@
 ---
 name: reels-gunluk
-description: Tiny History Tales günlük hattı. Performansa ve kategori dönüşümüne göre yeni bir tarih olayı seçer, doğrular, reels-short-uret ile güçlü kancalı 30 sn çocuk videosu üretir ve 17:00'de (TR) yayına açılacak şekilde gizli yükler. Kullanıcıya soru sormadan, baştan sona tek seferde çalışır.
+description: Tiny History Tales günlük hattı. Kitle raporuna (haftalık yenilenir), performansa ve kategori dönüşümüne göre yeni bir tarih olayı seçer, doğrular, reels-short-uret ile güçlü kancalı 30 sn çocuk videosu üretir, rapordaki hashtag rehberiyle açıklama yazar ve 17:00'de (TR) yayına açılacak şekilde gizli yükler. Kullanıcıya soru sormadan, baştan sona tek seferde çalışır.
 ---
 
 # Günlük Short (Tiny History Tales)
@@ -10,6 +10,10 @@ Kimseye soru sorma. Bir adım başarısız olursa yükleme yapma, hatayı kaydet
 
 Kanal: çocuklara özel, dilsiz, her gün farklı bir tarih olayı (`docs/decisions.md` 12-18).
 
+## 0. Kitle raporu
+- `departmanlar/reels/kitle.md` yoksa veya içindeki `Tarih:` 7 günden eskiyse önce `skills/reels-kitle-arastirma/SKILL.md` adımlarını uygula. Araştırma başarısız olursa hattı durdurma; eski rapor varsa onunla, yoksa raporsuz devam et ve bunu kayıt satırına not et.
+- Raporu oku: öne çıkanlar, yaklaşan özel günler, konu havuzu, hashtag rehberi.
+
 ## 1. Ne işe yaradığını öğren
 - `departmanlar/reels/performans.md` dosyasını oku (betik her sabah YouTube'dan günceller; yoksa veya 5'ten az video varsa bu adımı atla).
 - Hangi kategori, başlık tarzı ve kancanın daha çok izlendiğine bak. Bugünkü seçimlerde bunu kullan, ama tek bir kalıba sıkışma.
@@ -18,10 +22,12 @@ Kanal: çocuklara özel, dilsiz, her gün farklı bir tarih olayı (`docs/decisi
 - Kategoriler `config/konular.json` içinde.
 - Son 7 videoda kullanılan kategorileri `logs/gunluk.log` dosyasının 3. sütunundan bul. Onları seçme.
 - Kalanlardan, `performans.md` varsa ortalaması en yüksek olanı, yoksa en uzun süredir kullanılmayanı seç.
+- İstisna: kitle raporundaki bir özel gün önümüzdeki 3 gün içindeyse ve son 7 videoda kullanılmamışsa, o günün kategorisini seç.
 
 ## 3. Konu seç
 - Daha önce kullanılanları öğren: `departmanlar/reels/videolar/*/sahne.md` başlıkları, `departmanlar/reels/fikirler.md` ve `logs/youtube.log`. Aynı olayı tekrar seçme.
-- Seçtiğin kategoride `skills/reels-hikaye-fikri` kurallarıyla 3 aday fikir düşün, kullanıcı beklemeden en güçlüsünü seç: kancası en şaşırtıcı ve en kolay çizilebilen.
+- Adaylar önce kitle raporunun konu havuzundan gelir: seçtiğin kategoride durumu `bekliyor` olan konular (özel güne bağlı olan önce). Havuzda yetmezse `skills/reels-hikaye-fikri` kurallarıyla tamamla. Toplam 3 aday düşün, kullanıcı beklemeden en güçlüsünü seç: kancası en şaşırtıcı ve en kolay çizilebilen.
+- Havuzdan seçtiysen `kitle.md` içinde o satırın durumunu `kullanıldı (<tarih>)` yap.
 - Sadece gerçek tarih olayları: etiket `Belgelenmiş` veya `Rivayet`. `Kurgu` yok.
 - Web aramasıyla en az iki güvenilir kaynaktan doğrula. Doğrulayamazsan başka olay seç.
 - Çocuk dostu olmalı: savaş, ölüm, felaket veya şiddet merkezli olaylardan kaçın.
@@ -55,8 +61,9 @@ Video klasörüne `yukleme.json` yaz:
 ```json
 {"baslik": "...", "aciklama": "...", "etiketler": ["..."], "kategori": "<id>", "baslik_adaylari": ["...", "...", "..."]}
 ```
-- `aciklama`: 2-3 cümlelik çocuk dostu özet. `Rivayet` ise "Rivayete göre" ile başlasın. Sonuna "Kaynaklar:" satırında kullandığın kaynakların adlarını yaz (bağlantı yok).
-- `etiketler`: 3-6 kısa Türkçe etiket.
+- `aciklama`: 2-3 cümlelik çocuk dostu özet. `Rivayet` ise "Rivayete göre" ile başlasın. Sonra "Kaynaklar:" satırında kullandığın kaynakların adlarını yaz (bağlantı yok). En son satır hashtag satırı: kitle raporunun hashtag rehberinden `#Shorts` + sabit hashtag'ler + bu kategorinin hashtag'leri, toplam 3-5 hashtag, hepsi videonun konusuyla ilgili. Rapor yoksa yalnızca `#Shorts`.
+- `etiketler`: 3-6 kısa etiket: rehberdeki kategori etiketleri + bu videoya özgü 1-3 etiket (olayın/kişinin adı gibi).
+- Başlıkta hashtag kullanma (`#Shorts`'u betik ekler).
 
 ## 7. Yükle
 ```
